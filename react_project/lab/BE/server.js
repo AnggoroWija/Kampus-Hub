@@ -9,7 +9,7 @@ const PORT = 3000;
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-// Menampilkan halaman 
+
 app.get("/", (req,res) => {
     res.sendFile(path.join(__dirname, "views", "login.html"))
 })
@@ -17,7 +17,6 @@ app.get("/index", (req, res) => {
     res.sendFile(path.join(__dirname, "views", "index.html"));
 }); 
 
-// Route mahasiswa
 app.use("/mahasiswa", mahasiswaRoutes);
 app.post("/login",async (req,res) => {
     const namaInput = req.body.nama.toLowerCase();

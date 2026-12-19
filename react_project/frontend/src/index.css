@@ -1,76 +1,300 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f7f5;
+    color: #222;
+}
+
 #style1 {
-    padding: 15px;
-    font-family: sans-serif;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+#style2 {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header & Navbar */
 #heading {
-     background-color: darkgreen;
-     color: white;
-     padding: 15px;
-    border: 2px solid black;
-    border-radius: 8px;
+    background: linear-gradient(135deg, #006400, #004d00);
+    color: white;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
 }
+
+#heading h2 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+#heading p {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
 #nav {
-    padding: 10px;
-    border-bottom: 2px dashed black;
+    background-color: #e9f5ec;
+    padding: 12px 25px;
+    border-bottom: 2px solid #006400;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
-.article {
-    background-color: lightgray;
-    width: 97%;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: auto;
-    margin-bottom: auto;
-    padding: 10px;
-    border: 2px solid black;
-    border-radius: 15px;
-    margin-top: 10px;
-    cursor: pointer;
-    transition: 0.1s all linear;
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
 }
-.article:hover {
-    background-color: darkgray;
-    transform: scale(1.02);
-}
-}
-a {
+
+#nav a {
     text-decoration: none;
+    color: #004d00;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.2s;
 }
+
+#nav a:hover, #nav a.active {
+    background-color: #006400;
+    color: white;
+}
+
+/* Konten Utama */
+.main-content {
+    padding: 25px;
+    flex: 1;
+}
+
+/* Kartu Berita Public */
+.article {
+    background-color: #ffffff;
+    padding: 18px 20px;
+    border: 1px solid #d0e2d4;
+    border-left: 5px solid #006400;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    transition: 0.2s;
+}
+
+.article:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,100,0,0.1);
+}
+
+.badge-kategori {
+    background-color: #e6ffe6;
+    color: #006400;
+    border: 1px solid #006400;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Box Form & Auth */
+.auth-box {
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #f8fcf9;
+    border: 1px solid #b8d8be;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+.auth-box h3, .admin-container h3 {
+    margin-top: 0;
+    color: #006400;
+    border-bottom: 2px solid #e0eee3;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+.input-kampus {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.input-kampus:focus {
+    outline: none;
+    border-color: #006400;
+    box-shadow: 0 0 0 3px rgba(0, 100, 0, 0.12);
+}
+
+/* Tombol */
+.btn-kampus {
+    background-color: #006400;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-kampus:hover {
+    background-color: #004d00;
+}
+
+.btn-edit {
+    background-color: #f0ad4e;
+    color: #222;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 6px;
+}
+
+.btn-danger {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-danger:hover {
+    background-color: #b52b27;
+}
+
+/* Panel Admin & Detail Box */
+.admin-container {
+    padding: 20px 25px;
+}
+
+.form-admin-box {
+    background-color: #f8fcf9;
+    border: 1px solid #b8d8be;
+    border-radius: 8px;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+#detailbox {
+    padding: 20px;
+    border: 1px solid #b8d8be;
+    border-radius: 10px;
+    background-color: #f8fcf9;
+}
+
+/* Tabel Rapi */
+.tabel-kampus {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.tabel-kampus th {
+    background-color: #006400;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.tabel-kampus td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.tabel-kampus tr:hover {
+    background-color: #f4faf5;
+}
+
+/* List Item */
 .list-mhs {
     list-style: none;
     padding: 0;
 }
+
 .item-mhs {
-    padding: 8px;
-    border: 1px solid #ccc;
-    margin-top: 5px;
+    padding: 12px 15px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    margin-top: 8px;
     cursor: pointer;
-    background: #f9f9f9
+    background: #ffffff;
+    transition: 0.15s;
 }
-.item-mhs:hover {background: #5d5d5d2d}
 
-#detailbox {
-    margin-top: 15px;
-    padding: 15px;
-    border: 2px solid darkgreen;
-    border-radius: 8px;
-    background-color: #f0fff0;
+.item-mhs:hover {
+    background: #eef7f0;
+    border-color: #006400;
 }
+
+/* Notifikasi */
+.alert-error {
+    background-color: #fdecea;
+    color: #b71c1c;
+    border: 1px solid #f5c6cb;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.alert-sukses {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+    border: 1px solid #c3e6cb;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
 #footer {
-    background-color: #333;
-    color: white;
-    padding: 20px;
+    background-color: #222;
+    color: #ccc;
+    padding: 15px;
     text-align: center;
-    border-radius: 4px;
-}
-
-
-@media (max-width: 700px) {
-    #heading,
-    #nav,
-    main,
-    #footer {
-        white-space: nowrap;
-    }
-    #style1 {
-        width: fit-content;
-    }
+    font-size: 13px;
+    margin-top: auto;
 }

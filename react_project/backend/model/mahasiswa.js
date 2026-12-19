@@ -6,7 +6,8 @@ const mahasiswaSchema = new mongoose.Schema({
     },
     nim: {
         type: String,
-        required: true
+        required: true,
+        unique: true
     },
     email: {
         type: String,
